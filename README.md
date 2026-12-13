@@ -10,6 +10,14 @@ Control your Mac from a terminal, including from your phone over SSH. Launch app
 - Xcode or Swift 5.9 or later to build from source.
 - Screen Recording and Accessibility permissions for the app that runs `mac`, as needed. Some commands may also trigger macOS Automation permission prompts.
 
+## Install with Homebrew
+
+```sh
+brew install govijr/tap/mac-cli
+```
+
+The formula builds from source and requires Xcode or the Xcode Command Line Tools.
+
 ## Install from source
 
 ```sh
