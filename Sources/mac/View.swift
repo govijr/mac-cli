@@ -512,7 +512,7 @@ final class Viewer {
         let c = Synth.cursor, r = layout.rect
         let u = (c.x - cap.origin.x - r.minX) / r.width
         let v = (c.y - cap.origin.y - r.minY) / r.height
-        return (0..<1).contains(u) && (0..<1).contains(v) ? (u, v) : nil
+        return (0..<1).contains(u) && (0..<1).contains(v) ? (Double(u), Double(v)) : nil
     }
 
     /// Full-resolution frames through the kitty graphics protocol (kitty, Ghostty, Rex, WezTerm…).
